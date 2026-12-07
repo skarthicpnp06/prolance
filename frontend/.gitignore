@@ -1,0 +1,18 @@
+# Frontend
+node_modules/
+dist/
+.env
+
+# Backend (Spring Boot)
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# Secrets (add later when you build the backend)
+application-local.properties
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

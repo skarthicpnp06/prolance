@@ -1,0 +1,76 @@
+.dash-stats {
+  margin-bottom: 24px;
+}
+
+.dash-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.dash-head {
+  margin-bottom: 4px;
+}
+
+.dash-job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-job {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-job-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.dash-chat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.dash-chat-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.dash-chat-info span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.dash-unread {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 11px;
+  padding: 1px 8px;
+}
+
+.dash-chat-all {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .dash-columns {
+    grid-template-columns: 1fr;
+  }
+}
+

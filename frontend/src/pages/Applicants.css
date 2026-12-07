@@ -1,0 +1,34 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.applicant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.applicant {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.applicant-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.applicant-proposal {
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+

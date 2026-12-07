@@ -1,0 +1,70 @@
+.bubble-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.bubble-row.mine {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+.bubble-mine {
+  background: #dcf8c6;
+  color: #111827;
+  border-bottom-right-radius: 2px;
+}
+
+.bubble-other {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 2px;
+}
+
+.bubble-text {
+  white-space: pre-wrap;
+}
+
+.bubble-meta {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.ticks {
+  letter-spacing: -2px;
+}
+
+.ticks.seen {
+  color: #2563eb;
+  opacity: 1;
+}
+
+.bubble-image {
+  max-width: 220px;
+  max-height: 220px;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.bubble-file {
+  display: block;
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 6px;
+  margin-bottom: 4px;
+  word-break: break-all;
+}
+
+

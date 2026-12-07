@@ -1,0 +1,40 @@
+.job-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.job-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-card-title {
+  font-size: 17px;
+}
+
+.job-card-title a {
+  color: var(--heading);
+}
+
+.job-card-desc {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.job-card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.job-card-client {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.job-card-actions {
+  margin-top: 4px;
+}
+

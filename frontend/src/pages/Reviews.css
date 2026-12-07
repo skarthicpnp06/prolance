@@ -1,0 +1,43 @@
+.reviews-page {
+  max-width: 820px;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reviews-received-title {
+  margin-top: 28px;
+}
+
+.star-picker {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--border);
+  cursor: pointer;
+  width: auto;
+  padding: 0 2px;
+}
+
+.star.on {
+  color: #f59e0b;
+}
+
+.review-stars {
+  color: #f59e0b;
+}
+
+.review-list textarea {
+  margin-bottom: 10px;
+}
+
+

@@ -1,0 +1,52 @@
+.job-details {
+  max-width: 820px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.job-main {
+  margin-bottom: 20px;
+}
+
+.job-title {
+  font-size: 28px;
+  color: var(--heading);
+  margin: 10px 0 4px;
+}
+
+.job-facts {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+  padding: 14px 16px;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.job-facts div {
+  display: flex;
+  flex-direction: column;
+}
+
+.fact-label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.job-desc {
+  white-space: pre-wrap;
+  margin-bottom: 16px;
+}
+
+.owner-actions {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
